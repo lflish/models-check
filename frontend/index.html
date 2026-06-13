@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Model Check · 模型连通性测试</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            ink: { 950:'#0a0a0f', 900:'#0f1117', 850:'#151823', 800:'#1a1d29', 700:'#252938', 600:'#363b4f' },
+            accent: { DEFAULT:'#6366f1', hover:'#4f46e5', glow:'#818cf8' },
+          },
+          fontFamily: { mono: ['ui-monospace','SFMono-Regular','Menlo','monospace'] },
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="antialiased min-h-screen">
+  <div id="app"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
